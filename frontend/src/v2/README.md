@@ -62,14 +62,9 @@ Phone styles live in two media queries at the bottom of `styles.css`:
 
 When adding a control, give it a visible label and check it at 360px. Keep `env(safe-area-inset-bottom)` on anything fixed near the bottom so it clears the iPhone home bar.
 
-## Switching between the old and new UI
+## Entry point
 
-Both entry points call `mountUiSwitcher()` from `src/ui-switcher.js`. It adds the same edge tab to either app; edit only that file to change the destination, label, or styling. The tab reads **New UI** in the legacy app and **Old UI** here.
-
-- Legacy app: `index-legacy.html` (entry `src/main.js`)
-- v2 app: `index.html` (entry `src/v2/main.js`)
-
-For a quick side-by-side at 375px, open `frontend/mobile-preview.html` while the Vite dev server is running.
+`index.html` loads `src/v2/main.js`. This is the only UI; there is no legacy app or switcher.
 
 ## Demo mode
 

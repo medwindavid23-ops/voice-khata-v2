@@ -1,19 +1,8 @@
 import { defineConfig } from 'vite';
-import { fileURLToPath } from 'node:url';
 
 const backend = 'http://127.0.0.1:8000';
-const htmlEntry = (file) => fileURLToPath(new URL(file, import.meta.url));
 
 export default defineConfig({
-  // Both UIs are shipped so the shared switcher works in dev and production.
-  build: {
-    rollupOptions: {
-      input: {
-        app: htmlEntry('./index.html'),
-        legacy: htmlEntry('./index-legacy.html'),
-      },
-    },
-  },
   server: {
     port: 5173,
     host: '127.0.0.1',

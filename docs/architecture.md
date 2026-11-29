@@ -6,7 +6,7 @@ Voice Khata is a real-time voice-driven digital ledger for kirana stores.
 
 ## Components
 
-- Frontend (React + Vite): UI, microphone capture, WebSocket client, audio playback
+- Frontend (Vite + vanilla JS in `src/v2`): UI, microphone capture, WebSocket client, audio playback
 - Backend (FastAPI): REST APIs, WebSocket orchestrator, business logic, DB access
 - AI Layer: Gnani Prisma (STT), LLM (intent extraction), Gnani Timbre (TTS)
 - Database: SQLite (dev) / PostgreSQL (prod)

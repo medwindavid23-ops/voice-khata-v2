@@ -10,7 +10,6 @@ import {
   shouldShowWelcome,
 } from '../features/login.js';
 import { ALL_PAGES, MOBILE_NAV_IDS, NAV_GROUPS, PLANNED_FEATURES, pageById } from './registry.js';
-import { mountUiSwitcher } from '../ui-switcher.js';
 
 /* ------------------------------------------------------------------ *
  * Small helpers
@@ -960,7 +959,6 @@ window.addEventListener('hashchange', () => {
  * ------------------------------------------------------------------ */
 (async function boot() {
   mountShell();
-  mountUiSwitcher('v2');
   if (window.location.hash !== `#/${state.view}`) {
     window.history.replaceState(null, '', `#/${state.view}`);
   }

@@ -32,7 +32,7 @@ Voice Khata solves this by letting the shopkeeper speak naturally (for example: 
 
 | Layer | Technology |
 |---|---|
-| Frontend | Vite vanilla JS (+ optional React prototype) |
+| Frontend | Vite + vanilla JS (`src/v2`) |
 | Audio | MediaRecorder + Web Audio API, native WebSocket |
 | Backend | Python 3.11 + FastAPI + Uvicorn (async) |
 | ORM | SQLAlchemy 2.0 async |
@@ -80,9 +80,9 @@ npm run dev
 
 Open http://localhost:5173 for the UI and http://127.0.0.1:8000/docs for the API.
 
-## New UI / UX (v2)
+## UI / UX
 
-The app now boots a redesigned, voice-first workspace:
+The app boots a voice-first workspace:
 
 ```text
 frontend/index.html          -> loads /src/v2/main.js
@@ -90,9 +90,6 @@ frontend/src/v2/main.js      -> views, actions, voice + API wiring
 frontend/src/v2/registry.js  -> page system: groups, labels, icons, mobile tabs, roadmap
 frontend/src/v2/styles.css   -> warm-paper / forest theme, desktop sidebar, mobile bottom nav
 frontend/src/v2/README.md    -> how to add a new page
-frontend/src/ui-switcher.js  -> shared old/new UI edge tab
-frontend/index-legacy.html   -> previous UI, still switchable at runtime
-frontend/mobile-preview.html -> optional 375px side-by-side dev preview
 ```
 
 What changed:
@@ -104,7 +101,6 @@ What changed:
 - **Market** searches wholesale offers; **Profile** handles shop, language and voice replies.
 - **More** is a page-system hub: ready tools plus a clearly marked roadmap for planned features.
 - Desktop uses a grouped sidebar; phones get a sticky topbar plus a floating 5-tab bottom nav. Every page has a hash route (`#/customers`, `#/stock`, …).
-- Both UIs now show the same small edge tab — **New UI** in the legacy app, **Old UI** in v2 — so you can flip between them without typing a URL. The tab lives in `src/ui-switcher.js`; edit that one file to change its destinations or label.
 
 Adding a feature only requires a registry entry and a renderer — sidebar, mobile tab, URL and the More page update themselves. See `frontend/src/v2/README.md`.
 

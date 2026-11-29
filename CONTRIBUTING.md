@@ -10,7 +10,7 @@
 ## Code Style
 
 - Python: follow PEP 8. Use type hints. Format with `black`.
-- JavaScript/React: use ESLint + Prettier. Functional components only.
+- JavaScript: use ESLint + Prettier. App code lives in `frontend/src/v2`.
 - Commit messages: use conventional commits (feat:, fix:, docs:, chore:, test:).
 
 ## Pull Request Process
