@@ -1,0 +1,12 @@
+.git
+.github
+**/node_modules
+**/venv
+**/__pycache__
+**/*.pyc
+**/.env
+**/.env.*
+backend/voice_khata.db
+backend/*.log
+frontend/dist
+docs
